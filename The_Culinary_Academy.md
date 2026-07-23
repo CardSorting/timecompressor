@@ -2,25 +2,25 @@
 
 ## THE LEFTOVER
 
-At Number Four, Parsley Lane, dinner was an exercise in sensory eradication. 
+At Number Four, Parsley Lane, dinner was an exercise in absolute sensory eradication. 
 
-Mr. and Mrs. Garnish took immense civic pride in consuming food that tasted of nothing at all. In their household, flavor was viewed not merely as a vulgarity, but as an existential threat to order and decorum. Mr. Garnish, a broad, thick-necked man whose gray mustache resembled a pad of steel wool, served as Senior Director at BeigeFoods Industrial—a conglomerate dedicated to pressing high-yield soy isolates into perfectly uniform, odorless gray squares. Mrs. Garnish, long-necked and thin as a dried celery stalk, spent her mornings leaning over the garden fence, peering into neighboring kitchens to ensure no rogue cloves of garlic or illicit sprigs of thyme compromised the neighborhood’s hygienic neutrality. 
+Mr. and Mrs. Garnish took immense civic pride in consuming food that tasted of nothing whatsoever. In their household, flavor was viewed not merely as a vulgarity, but as an existential threat to order and decorum. Mr. Garnish, a broad, thick-necked man whose gray mustache resembled a strip of steel wool, served as Senior Director at BeigeFoods Industrial—a conglomerate dedicated to pressing high-yield soy isolates into perfectly uniform, odorless gray squares. Mrs. Garnish, long-necked and thin as a dried celery stalk, spent her mornings leaning over the garden fence, peering into neighboring kitchens to ensure no rogue cloves of garlic or illicit sprigs of thyme compromised the neighborhood’s hygienic neutrality. 
 
-Together with their toddler son, Gordon—a bloated, pale child prone to damp, bellowing tantrums—the Garnishes believed they had crafted the ideal life. It was sterile, predictable, and entirely unseasoned.
+Together with their toddler son, Gordon—a bloated, pale child whose default state was a damp, bellowing tantrum—the Garnishes believed they had crafted the ideal life. It was sterile, predictable, and entirely unseasoned.
 
-They had, however, a secret—a dark, terrifying secret that kept Mrs. Garnish awake at night, clutching her unflavored chamomile tea. 
+They had, however, a secret. A dark, terrifying secret that kept Mrs. Garnish awake at night, clutching her unflavored chamomile tea. 
 
-Mrs. Garnish had a sister, but as far as Number Four was concerned, Lily Saffron did not exist. Lily and her husband, James, belonged to *that* world—the hidden, subterranean sphere of the Gastronome Arcana. They were culinary alchemists, practitioners of high flavor and wild, volatile seasonings. The mere thought of the Saffrons—with their copper sauté pans, wild yeast starters, and fragrant reductions—sent shivers down Mr. Garnish’s spine. Worst of all, the Saffrons had an infant son named Kaelen. The Garnishes shuddered at the terrifying prospect of Gordon ever encountering a cousin who might possess a functioning palate.
+Mrs. Garnish had a sister. But as far as Number Four was concerned, Lily Saffron did not exist. Lily and her husband, James, belonged to *that* world—the hidden, dangerous subterranean sphere of the Gastronome Arcana. They were culinary alchemists, practitioners of high flavor and wild, volatile seasonings. The mere thought of the Saffrons—with their copper saute pans, wild yeast starters, and fragrant reductions—sent shivers down Mr. Garnish’s spine. Worst of all, the Saffrons had a infant son named Kaelen. The Garnishes shuddered at the terrifying prospect of Gordon ever encountering a cousin who might possess a functioning palate.
 
-On the gray, overcast Tuesday our story begins, the heavy autumn sky gave no indication that anything extraordinary was about to simmer into existence. 
+On the gray, overcast Tuesday our story begins, there was no indication in the heavy autumn sky that anything extraordinary was about to simmer into existence. 
 
-Mr. Garnish selected his greyest necktie, hummed a flat tune and scraped a spatula across a pot of lukewarm, unsalted porridge. Across the table, young Gordon was screaming, smashing his grey nutrient block into the high chair until it crumbled like damp plaster. 
+Mr. Garnish selected his greyest necktie, hummed a flat, monochromatic tune, and scraped a spatula across a pot of lukewarm, unalted porridge. Across the table, young Gordon was screaming hysterically, smashing his grey nutrient block into the high chair until it crumbled like damp plaster. 
 
 "Rascally appetite on the boy," Mr. Garnish chuckled approvingly, kissing his wife’s dry cheek as he grabbed his briefcase.
 
 He stepped outside and pulled his sedan out of the driveway. It was at the turn onto the main avenue that Mr. Garnish saw the first anomaly. 
 
-Sitting atop a brick garden wall was a stark, silver-tabby cat. But it wasn't merely sitting; it was staring at a printed neighborhood map with alarming, critical focus, its eyes framed by geometric, spectacle-like fur markings. Mr. Garnish blinked. He glanced back in his rearview mirror. The cat had not moved, but it was now glaring at the sign for Parsley Lane as though auditing its cleanliness rating. Mr. Garnish shook his head vigorously. Cats did not audit topology. It was a trick of the morning haze.
+Sitting atop a brick garden wall was a stark, silver-tabby cat. But it wasn't merely sitting; it was staring at a printed neighborhood map with alarming, critical focus, its eyes framed by geometric, spectacle-like fur markings. Mr. Garnish blinked. He glanced back in his rearview mirror. The cat had not moved, but it was now glaring at the street sign for Parsley Lane as though auditing its cleanliness rating. Mr. Garnish shook his head vigorously. Cats did not audit topology. It was a trick of the morning haze.
 
 Yet as his car crawled into the central commute, the world outside his windshield grew increasingly bizarre. 
 
@@ -28,7 +28,7 @@ Gridlocked in traffic, Mr. Garnish noticed small huddles of oddly dressed figure
 
 *Street performers,* Mr. Garnish thought bitterly, drumming his pudgy fingers on the steering wheel. *Or some ridiculous culinary charity.* 
 
-He arrived at BeigeFoods, determined to focus on quarterly yield targets for pressed oat-foam. But by afternoon, the strangeness could no longer be ignored. From his ninth-floor corner window, Mr. Garnish watched in rising panic as flocks of tawny falcons swept low over the city skyline, each carrying parchment rolls sealed with colored wax. Below on the sidewalks, the white-coated pedestrians were whispering in excited, frantic tones. 
+He arrived at BeigeFoods, determined to focus on quarterly yield targets for pressed oat-foam. But by afternoon, the strangeness could no longer be ignored. From his ninth-floor corner window, Mr. Garnish watched in rising panic as flocks of tawny falcons swept low over the city skyline in broad daylight, each carrying tight parchment rolls sealed with colored wax. Below on the sidewalks, the white-coated pedestrians were whispering in excited, frantic tones. 
 
 At one o’clock, stepping out to purchase a dry, unbuttered bread roll, Mr. Garnish brushed past a pair of older chefs leaning against a brick doorway. He caught the distinct, electric ozone tang of a high-temperature sear lingering in the air around them.
 
@@ -48,7 +48,7 @@ Mr. Garnish sat rigid in his armchair. Mrs. Garnish entered carrying two mugs of
 
 "Penny, dear," Mr. Garnish began nervously, clearing his throat. "You... haven't heard from your sister lately, have you?"
 
-Mrs. Garnish froze, turning rigid as slate. "No. As you well know, I do not have a sister."
+Mrs. Garnish froze, her posture turning to slate. "No. As you well know, I do not have a sister."
 
 "Of course," Mr. Garnish stammered. "It's just... the news... all these strange reports. And the name... their boy. He’d be about Gordon's age, wouldn't he? What was his name again?"
 
@@ -60,11 +60,11 @@ They went to bed in tense silence. But long after Mrs. Garnish’s breathing smo
 
 ***
 
-Midnight arrived with a heavy stillness. 
+Midnight arrived with a heavy, stillness. 
 
-A figure materialized on the corner of the lane so silently he might have crystallized directly out of the chilly air. The cat's ears twitched.
+A figure materialised on the corner of the lane so silently he might have crystallized directly out of the chilly night air. The cat's ears twitched.
 
-The man was tall, slender, and impossibly ancient. His silver hair and beard were long enough to be tucked neatly into his woven leather belt. Over a crisp, double-breasted tunic of crushed velvet purple, he wore a sweeping, flame-resistant linen cloak that brushed the pavement. His bright blue eyes glittered behind half-moon spectacles, perched upon a crooked nose that looked as if it had endured a lifetime of heavy copper sauté pans. 
+The man was tall, slender, and impossibly ancient. His silver hair and beard were so long they could be tucked neatly into his woven leather belt. Over a crisp, double-breasted tunic of crushed velvet purple, he wore a sweeping, flame-resistant linen cloak that brushed the pavement. His bright blue eyes glittered behind half-moon spectacles, perched upon a crooked, twice-broken nose that looked as if it had endured a lifetime of heavy copper sauté pans. 
 
 This was Master Chef Aethelred, Headmaster of the Grand Culinary Academy.
 
@@ -72,19 +72,19 @@ Aethelred reached into his deep velvet pocket and produced a heavy, silver cylin
 
 *Click.* 
 
-The nearest streetlamp flickered out, its amber light drawn with a soft vacuum *whoosh* into the cylinder. He twisted it again. *Click.* The next lamp vanished into shadow. Twelve times he operated the Thermal Damper until the entire length of Parsley Lane was plunged into deep, silent darkness, preserving the street’s ambient heat and privacy. 
+The nearest streetlamp flickered out, its amber light drawn with a soft, vacuum *whoosh* directly into the cylinder. He twisted it again. *Click.* The next lamp vanished into shadow. Twelve times he operated the Thermal Damper until the entire length of Parsley Lane was plunged into deep, silent darkness, preserving the street’s ambient heat and privacy. 
 
 Slipping the silver device back into his pocket, Aethelred walked toward Number Four and sat on the brick wall beside the cat.
 
 "Good evening, Inspector Stern," he said softly, without looking over.
 
-The cat shimmered into a severe-looking woman with her dark hair pulled into an immaculate, tight bun. She wore square-framed glasses matching the cat's eye markings and an emerald-green wool culinary coat.
+The cat shimmered. In its place sat a severe-looking woman with her dark hair pulled into an immaculate, tight bun. She wore square-framed glasses matching the cat's eye markings and an emerald-green wool culinary coat.
 
 "How did you spot me, Aethelred?" she asked, her voice sharp and precise.
 
 "My dear Minerva, I have never seen a stray cat hold its spine with such unyielding kitchen discipline."
 
-Inspector Stern sniffed. "You would be stiff, too, if you had spent twelve hours sitting on cold masonry while the entire kingdom abandons all sanitary protocol. Celebrations everywhere! I passed three secret banquets on my way here. Even the Palate-Deaf have noticed the spice clouds." She pointed toward the darkened windows of Number Four. "Is it true, then? About James and Lily?"
+Inspector Stern sniffed. "You would be stiff, too, if you had spent twelve hours sitting on cold masonry while the entire kingdom abandons all sanitary protocol. Celebrations everywhere! I passed three secret banquets on my way here. Even the Palate-Deaf have noticed the spice clouds." She gestured toward the darkened windows of Number Four. "Is it true, then? About James and Lily?"
 
 Aethelred bowed his head, his gentle countenance darkening with profound sorrow. "It is true. They are gone."
 
@@ -92,7 +92,7 @@ Inspector Stern gasped, clutching her linen collar. "And... Gloom? Lord Gloom hi
 
 "When he turned his dark flame upon young Kaelen last night in Gordian's Hollow," Aethelred said slowly, "his power collapsed. The boy survived. Gloom’s absolute void thinned to ash, and he fled into the shadows, stripped of his form."
 
-"An infant thrumming with enough ancestral taste memory to break Gloom’s Scorch?" Stern whispered, her eyes shining with disbelief. "It is miraculous. But why bring the child *here*? To these... these flavor-sterilized monsters? I’ve watched them all day, Aethelred. The woman spent twenty minutes scrubbing a carrot until it lost all color, and the boy spent his lunch screaming and kicking his mother!"
+"A infant thrumming with enough ancestral taste memory to break Gloom’s Scorch?" Stern whispered, her eyes shining with disbelief. "It is miraculous. But why bring the child *here*? To these... these flavor-sterilized monsters? I’ve watched them all day, Aethelred. The woman spent twenty minutes scrubbing a carrot until it lost all color, and the boy spent his lunch screaming and kicking his mother!"
 
 "They are his only surviving blood," Aethelred replied firmly. "Here, away from the clamor of fame, Kaelen can grow in peace. Every kitchen from Paris to Tokyo will know his name when he is ready. But for now, he must be a boy."
 
@@ -100,7 +100,7 @@ Before Stern could argue, a low, thrumming vibration echoed through the cobbles.
 
 The rumble swelled into a deep, rhythmic roar. Down from the dark clouds descended a massive, customized hearth-rig—a heavy, matte-black iron delivery transport equipped with copper exhaust pipes that vented the rich, intoxicating aromas of roasted chicory and hardwood smoke. 
 
-The rig landed with a hydraulic sigh. The driver’s door swung wide, and a figure stepped out that dwarfed humanity itself. He was twice the height of an ordinary man and thrice as wide, clad in heavy oilskin aprons and leather boots the size of wood ovens. A tangled bush of wild black hair and beard framed a face with eyes like dark currant berries. In his massive, oak-calloused arms, he cradled a swaddle of thick flannel.
+The rig landed with a hydraulic sigh. The driver’s door swung wide, and a figure stepped out who dwarfed humanity itself. He was twice the height of a normal man and thrice as wide, clad in heavy oilskin aprons and leather boots the size of wood-ovens. A tangled bush of wild black hair and beard framed a face containing eyes like dark currant berries. In his massive, oak-calloused arms, he cradled a swaddle of thick flannel.
 
 "Chef Aethelred, sir! Inspector," the giant boomed softly, his voice like grinding millstones.
 
@@ -114,7 +114,7 @@ Aethelred and Stern leaned over the flannel bundle. Inside lay a sleeping infant
 
 "Yes," Aethelred said gravely. "That sear will remain. It is the signature of his mother's ultimate protective alchemy."
 
-Marrow swallowed hard, a tear the size of a plum rolling down his whiskery cheek. "Can I... can I give him a proper hearth-farewell, sir?"
+Marrow swallowed hard, a tear the size of a plum leaking down his whiskery cheek. "Can I... can I give him a proper hearth-farewell, sir?"
 
 The giant bent his massive head and gently brushed his bristly beard against the child’s forehead. Then he let out a muffled, trembling sob that shook his massive shoulders.
 
@@ -126,7 +126,7 @@ For a long moment, the three figures stood beneath the moonlit sky, watching the
 
 "Well," Aethelred said at last, his voice thick with quiet resolve. "Our work here is done. We must prepare for what lies ahead."
 
-Marrow wiped his nose on his heavy sleeve, climbed back into his roaring hearth-rig, and launched it into the night sky with a rush of warm oak smoke. Inspector Stern transformed once more into the silver tabby, slinking silently into the shadows of the garden hedge.
+Marrow wiped his nose on his heavy sleeve, climbed back into his roaring hearth-rig, and launched it into the starry sky with a rush of warm oak smoke. Inspector Stern transformed once more into the silver tabby, slinking silently into the shadows of the garden hedge.
 
 Master Chef Aethelred turned back at the corner of Parsley Lane. He raised his silver Damper, clicked it once, and restored the warm amber lamps to the street. He looked at the tiny bundle resting quietly on the threshold of Number Four.
 
@@ -134,15 +134,15 @@ Master Chef Aethelred turned back at the corner of Parsley Lane. He raised his s
 
 With a soft rustle of his velvet cloak, he vanished into the dark.
 
-A cool autumn breeze rustled the manicured hedges of Parsley Lane. Inside his flannel swaddle, Kaelen turned slightly, his small hand curling around the parchment letter. He slept on, unaware that he was extraordinary, unaware that his name would one day echo through the grandest kitchens in the world—and unaware that in a few hours, his aunt’s screech over the morning milk bottles would plunge him into ten long years of unseasoned darkness.
+A cool autumn night breeze rustled the manicured hedges of Parsley Lane. Inside his flannel swaddle, Kaelen turned slightly, his small hand curling around the parchment letter. He slept on, unaware that he was extraordinary, unaware that his name would one day echo through the grandest kitchens in the world—and unaware that in a few hours, his aunt’s screech over the morning milk bottles would plunge him into ten long years of unseasoned darkness.
 
 # CHAPTER TWO
 
 ## THE SHATTERED DISPLAY
 
-Nearly ten years had passed since the Garnishes had discovered their infant nephew on their doorstep, but Number Four, Parsley Lane remained resolutely, fiercely unseasoned. 
+Nearly ten years had passed since the Garnishes had discovered their infant nephew shivering on their doorstep, but Number Four, Parsley Lane remained resolutely, fiercely unseasoned. 
 
-The sun rose each morning over identical lawns, casting a dull glare across the polished brass numbers on the door. It glided through the pristine living room, illuminating rows of framed photographs along the mantelpiece. A decade ago, the pictures had featured a swollen, pink baby resembling a poached pork dumpling in various pastel bonnets. Now, they documented Gordon’s growth into a hulking ten-year-old: Gordon on a mechanical lawnmower, Gordon clutching a tub of industrial lard-cream, Gordon receiving a bronze medal for most efficient calorie consumption. 
+The sun rose each morning over identical lawns, casting a dull glare across the polished brass numbers on the door. It glided through the pristine living room, illuminating rows of framed photographs along the mantelpiece. A decade ago, the pictures had featured a swollen, pink baby resembling a poached pork dumpling in various pastel bonnets. Now, they documented Gordon’s expansion into a hulking ten-year-old: Gordon on a mechanical lawnmower, Gordon clutching a tub of industrial lard-cream, Gordon receiving a bronze medal for most efficient calorie consumption. 
 
 There was no physical evidence whatsoever that another boy shared the house.
 
@@ -156,7 +156,7 @@ Kaelen opened his eyes. He heard the heavy clatter of a tin skillet hitting the 
 
 The door rattled violently.
 
-"Are you awake yet?" his aunt screeched.
+"Are you awake yet?" his aunt screech-demanded.
 
 "Yes, Aunt Penny," Kaelen called out.
 
@@ -164,13 +164,13 @@ The door rattled violently.
 
 Kaelen sighed quietly. Gordon’s tenth birthday. How could he have forgotten?
 
-He searched the dim pantry floor for his socks, shaking two small gray spiders out of his shoe. He didn't mind the spiders; the pantry was crowded with them, along with dusty mason jars of unbleached flour, tins of shelf-stable lard, and stack after stack of BeigeFoods grain-wafers. 
+He searched the dim pantry floor for his socks, shaking a pair of small gray spiders out of his shoe. He didn't mind the spiders; the pantry was crowded with them, along with dusty mason jars of unbleached flour, tins of shelf-stable lard, and stack after stack of BeigeFoods grain-wafers. 
 
-When he emerged into the kitchen, the dining table was completely buried under a mountain of wrapped boxes. Gordon had been granted the ultra-thin handheld gaming console he had demanded, a motorized tricycle, a private television unit, and a high-velocity air-rifle. Gordon was a heavy, square-jawed boy with a face the pale pink of unboiled sausage, small eyes, and flat blond hair glued to his scalp. His main hobby was tormenting Kaelen, though he rarely caught him; Kaelen was deceptively fast.
+When he emerged into the kitchen, the dining table was completely buried under a mountain of wrapped boxes. Gordon had apparently been granted the ultra-thin handheld gaming console he had demanded, a motorized tricycle, a private television unit, and a high-velocity air-rifle. Gordon was a heavy, square-jawed boy with a face the pale pink of unboiled sausage, small watery eyes, and flat blond hair glued to his scalp. His principal hobby was tormenting Kaelen, though he rarely caught him; Kaelen was deceptively fast.
 
-In contrast to his massive cousin, Kaelen was as thin and wiry as a stainless-steel whisk. He wore oversized, faded gray hand-me-downs of Gordon’s that hung off his shoulders like discarded dishcloths. He had a sharp face, untamable thick black hair that defied all scissors, and striking, sea-green eyes behind round wire glasses—held together at the bridge by layers of opaque tape where Gordon had struck him. 
+In contrast to his massive cousin, Kaelen was as thin and wiry as a stainless-steel whisk. He wore oversized, faded gray hand-me-downs of Gordon’s that hung off his narrow shoulders like discarded dishcloths. He had a sharp, perceptive face, untamable thick black hair that defied all scissors, and striking, sea-green eyes behind round wire glasses—held together at the bridge by layers of opaque tape where Gordon had struck him. 
 
-The most intriguing aspect of Kaelen's face was the thin, pale line above his brow: a three-pronged sear mark. When Kaelen was six, he had dared to ask Aunt Penny how he had acquired it.
+The most intriguing aspect of Kaelen's face was the thin, pale line above his brow: a delicate, three-pronged sear mark. When Kaelen was six, he had dared to ask Aunt Penny how he had acquired it.
 
 "A kitchen fire," she had snapped without looking at him. "Your irresponsible parents blew themselves up experimenting with unstable oils. Don't ask questions."
 
@@ -188,7 +188,7 @@ His brow furrowed into a deep, angry crease.
 
 "Thirty-seven, then," Gordon snarled, his face reddening like a heating element.
 
-Kaelen, recognizing the warning signs of a full-scale meltdown, hastily shoveled a portion of unseasoned suet and dry toast into his mouth before the table could be upended.
+Kaelen, recognizing the warning signs of a full-scale culinary meltdown, hastily shoveled a portion of unseasoned suet and dry toast into his mouth before the table could be upended.
 
 "We’ll buy you two *more* packages while we're out today!" Aunt Penny promised frantically. "Two extra presents from the central depot! How is that, my sweet lamb?"
 
@@ -423,9 +423,9 @@ By Monday evening, they reached the desolate coast. Rain pounded the windshield 
 
 Perched atop a jagged, black rock out in the dark, churning ocean was a dilapidated, sea-battered wooden structure—the Old Curing Shack. 
 
-A toothless fisherman grinned wickedly as he rented Uncle Garnish a heavy iron hydro-skiff. They piled inside, shivering as icy salt spray drenched their clothes. The skiff battered through the dark waves until they reached the barren rock.
+A toothless local fisherman grinned wicked-like as he rented Uncle Garnish a heavy, iron hydro-skiff. They piled inside, shivering as icy salt spray drenched their clothes. The skiff battered through the dark waves until they reached the barren rock.
 
-The interior of the Curing Shack smelled of brine, seaweed, and rusted metal. Rain leaked through the roof, and the wind howled through the rotting wall-boards. Uncle Garnish’s "ration supply" consisted of a single box of stale crackers and four bruised bananas. He attempted to light a fire with empty cracker wrappers, but they merely smoked and died out. Still, he sat back in the dark, laughing maniacally. 
+The interior of the Curing Shack reeked of brine, seaweed, and rusted metal. Rain leaked through the roof, and the wind howled through the rotting wall-boards. Uncle Garnish’s "ration supply" consisted of a single box of stale crackers and four bruised bananas. He attempted to light a fire with empty cracker wrappers, but they merely smoked and died out. Still, he sat back in the dark, laughing maniacally. 
 
 "No postman’s swimming out here in a gale!" he chortled.
 
@@ -469,7 +469,7 @@ Then—*CRASH!*
 
 The iron-bound oak door was hit with such colossal force that it tore free from its iron hinges, crashing face-down onto the stone floor with a deafening thud. 
 
-Standing in the frame against the storm was a gargantuan figure. He was so immense his shoulders blocked out the howling gale entirely. A wild mane of tangled black hair and a bushy beard obscured most of his face, leaving only a pair of dark eyes glinting like peppercorns under heavy brows. 
+Standing in the frame against the storm was a gargantuan figure. He was so immense his broad shoulders blocked out the howling gale entirely. A wild mane of tangled black hair and a bushy beard obscured most of his weathered face, leaving only a pair of dark eyes glinting like polished peppercorns under heavy brows. 
 
 The giant stooped low, squeezing his massive frame through the doorway. He reached down, scooped up the heavy oak door with one hand, and effortlessly set it back into its iron frame, cutting off the ocean spray.
 
@@ -477,7 +477,7 @@ He turned, scanning the small room, his dark eyes crinkling at the corners.
 
 "Couldn't offer a traveler a warm brew, could yeh?" he rumbled, his voice deep as a rolling hearth-fire. "Bit of a choppy crossing out there."
 
-He took two strides toward the sofa. Gordon shrieked, scrambling backward and diving behind his mother, who was hiding shivering behind Uncle Garnish.
+He took two massive strides toward the sofa. Gordon shrieked, scrambling backward and diving behind his mother, who was hiding shivering behind Uncle Garnish.
 
 "Budge over, yeh fat dumpling," the giant grunted good-naturedly. 
 
@@ -767,9 +767,9 @@ Kaelen swallowed hard.
 
 "Yes," Cutler murmured quietly. "Great and terrible things were done by its brother. And we must expect great things from you, Kaelen Saffron."
 
-An hour later, carrying his heavy bags and his sleeping snowy falcon—whom he had named **Hedwig**—Kaelen sat with Marrow at King's Cross Station, eating a hot meal before catching his train back to Parsley Lane.
+An hour later, carrying his heavy bags and his sleeping snowy falcon—whom he had named **Plume**—Kaelen sat with Marrow at the Central Transit Terminal, eating a hot meal before catching his train back to Parsley Lane.
 
-"Marrow?" Kaelen asked softly, looking at his ticket for **Platform Eight and a Half**. "Everyone expects me to be brilliant... but I don't know anything about high gastronomy. What if I fail?"
+"Marrow?" Kaelen asked softly, looking at his ticket for **Platform 8 ½**. "Everyone expects me to be brilliant... but I don't know anything about high gastronomy. What if I fail?"
 
 "Everyone starts at the beginning at Ambrosia, lad," Marrow said gently. "You’ve got the blood of master chefs in yer veins and a true heart. You’ll do just fine."
 
@@ -783,7 +783,7 @@ Kaelen’s final month at Number Four was surprisingly peaceful. Gordon was now 
 
 They did not assign him chores, shout at him, or lock him in the dry-goods pantry; in fact, they avoided looking at him altogether. While this isolation was a welcome relief, it grew dull after several weeks. 
 
-Kaelen spent his days in Gordon’s secondary bedroom reading his new textbooks by lamplight. His snowy falcon, whom he had named **Hedwig**, spent her nights swooping out the open window into the surrounding woodlands, returning before dawn to perch quietly atop Kaelen’s wardrobe. Every evening, Kaelen crossed off another day on a makeshift paper calendar taped to the wall, counting down the hours to September first.
+Kaelen spent his days in Gordon’s secondary bedroom reading his new textbooks by lamplight. His snowy falcon, whom he had named **Plume**, spent her nights swooping out the open window into the surrounding woodlands, returning before dawn to perch quietly atop Kaelen’s wardrobe. Every evening, Kaelen crossed off another day on a makeshift paper calendar taped to the wall, counting down the hours to September first.
 
 On the final morning of August, Kaelen descended to the living room, where Uncle Garnish sat watching a morning financial broadcast. Gordon let out a small squeak and fled the room the moment Kaelen entered.
 
@@ -813,23 +813,23 @@ Uncle Garnish barked out a harsh laugh. "Platform Eight and a Half? Don't talk n
 
 ***
 
-At ten-thirty the next morning, Uncle Garnish pulled his sedan to the curb outside King’s Cross Station. He hauled Kaelen’s heavy iron-bound trunk onto a brass luggage trolley, pushing it through the bustling concourse until they stood between Platforms Eight and Nine.
+At ten-thirty the next morning, Uncle Garnish pulled his sedan to the curb outside King’s Cross Station. He unceremoniously hauled Kaelen’s heavy iron-bound trunk onto a brass luggage trolley, pushing it through the bustling concourse until they stood between Platforms Eight and Nine.
 
-Uncle Garnish halted, pointing a pudgy finger with a sneer.
+Uncle Garnish halted, pointing a pudgy finger with a malicious sneer.
 
 "Well, there you are, boy. Platform Eight on your left, Platform Nine on your right. Your platform should be right in the middle, but it seems they forgot to build it."
 
-In the center stood a solid red-brick pillar flanked by a brass door marked *STAFF ONLY — UTILITY ACCESS*.
+In the center stood a solid, red-brick structural pillar flanked by a brass door marked *STAFF ONLY — UTILITY ACCESS*.
 
 "Have a lovely term," Uncle Garnish cackled, wheeling his trolley back toward the exit without another word.
 
-Kaelen stood alone amidst the sea of commuters, his heart sinking. The digital clock above the arrivals board read 10:42 AM. He had eighteen minutes to find a non-existent platform, carrying an iron trunk he could barely drag, a pocket full of gold Crowns, and a caged snowy falcon that was drawing bewildered stares from passersby.
+Kaelen stood alone amidst the sea of Eater commuters, his heart sinking. The digital clock above the arrivals board read 10:42 AM. He had eighteen minutes to find a non-existent platform, carrying an iron trunk he could barely drag, a pocket full of gold Crowns, and a caged snowy falcon that was drawing bewildered stares from passersby.
 
-He was beginning to panic when a snippet of conversation drifted over the ambient clatter of the concourse.
+He was beginning to panic when a snippet of conversation drifted over the ambient clatter of the station.
 
 "—teeming with Palate-Deaf commuters as usual—"
 
-Kaelen spun around. The speaker was a plump, kindly woman with a warm face, surrounded by four tall, gangly boys—all possessing fiery-red hair. Each boy was pushing a luggage trolley loaded with heavy trunks, and one held a brass cage containing a screech owl.
+Kaelen spun around. The speaker was a plump, kindly woman with a warm face, surrounded by four tall, gangly boys—all possessing bright, fiery-red hair. Each boy was pushing a luggage trolley loaded with heavy trunks, and one held a brass cage containing a screech owl.
 
 Heart pounding, Kaelen pushed his trolley behind them.
 
@@ -855,7 +855,7 @@ The woman turned with a warm smile. "Hello, dear. First time at Ambrosia? Rolan�
 
 "Yes," Kaelen stammered. "The thing is... I don't know how to..."
 
-"How to get onto the platform?" she finished kindly. "Not to worry, dear. All you have to do is walk straight at the brick barrier between Platforms Eight and Nine. Don't stop, and don't be afraid of crashing into it—that's key. Do it at a brisk run if you're nervous."
+"How to get onto the platform?" she finished kindly. "Not to worry, dear. All you have to do is walk straight at the brick barrier between Platforms Eight and Nine. Don't stop, and don't be afraid of crashing into it—that's key. Do it at a brisk trolley-run if you're nervous."
 
 "Right... thank you," Kaelen nodded.
 
@@ -865,15 +865,15 @@ Kaelen swallowed, gripped the brass handles of his cart, and broke into a run. T
 
 *Swoosh.*
 
-A sudden surge of ambient heat washed over his face, carrying the rich, irresistible scents of roasted coffee beans, dark chocolate, and seared herbs. The sounds of King's Cross vanished, replaced by the deep, rhythmic hiss of a high-pressure steam engine.
+A sudden surge of ambient heat washed over his face, carrying the rich, irresistible scents of roasted coffee beans, dark chocolate, and seared herbs. The sounds of the terminal concourse vanished, replaced by the deep, rhythmic hiss of a high-pressure steam engine.
 
 Kaelen opened his eyes.
 
-He stood upon a cobblestone transit vector bathed in golden lanterns. Overhead hung a iron sign: **PLATFORM 8 ½ — THE AMBROSIA EXPRESS**. 
+He stood upon a cobblestone transit vector bathed in golden lanterns. Overhead hung a cast-iron sign: **PLATFORM 8 ½ — THE AMBROSIA EXPRESS**. 
 
-Beside the platform rested a magnificent, black hydro-locomotive, its polished brass boilers venting thick, fragrant plumes of woodsmoke-scented steam into the vaulted glass canopy. Hundreds of students in traveling cloaks and chef’s whites were hauling trunks, loading crates of fresh produce, and shouting farewells to their families.
+Beside the platform rested a magnificent, matte-black hydro-locomotive, its polished brass boilers venting thick, fragrant plumes of woodsmoke-scented steam into the vaulted glass canopy. Hundreds of students in traveling cloaks and chef’s whites were hauling trunks, loading crates of fresh produce, and shouting farewells to their families.
 
-Kaelen pushed his trolley along the platform until he found an empty compartment near the rear of the train. He managed to heave Hedwig’s cage inside, but his heavy iron trunk refused to budge up the high step.
+Kaelen pushed his trolley along the platform until he found an empty compartment near the rear of the train. He managed to heave Plume’s cage inside, but his heavy iron trunk refused to budge up the high step.
 
 "Need a hand?" 
 
@@ -925,9 +925,9 @@ Kaelen smiled sympathetically. "If it makes you feel any better, until a month a
 
 Rolan brightened slightly. "Really? Eaters are truly awful, aren't they?"
 
-At noon, a cheerful woman pushed a brass trolley down the corridor, laden with warm pasties, spiced cakes, and sweet drinks. Kaelen, having been denied real food for a decade, purchased a mountain of treats—Pumpkin Pasties, Chocolate Frogs, Stockpot Cakes, and Bettie's Blind-Tasting Beans—and shared them all with Rolan.
+At noon, a cheerful woman pushed a brass trolley down the corridor, laden with warm pasties, spiced pastries, and sweet drinks. Kaelen, having been denied real food for a decade, purchased a mountain of treats—Pumpkin Pasties, Chocolate Frogs, Stockpot Cakes, and Bettie's Blind-Tasting Beans—and shared them all with Rolan.
 
-As they ate, Rolan explained the wonders of the culinary world: **The Service**—the fast-paced sport played on floating roasting peels; the **Four Kitchen Houses** of Ambrosia (*Sear, Proof, Cure, and Ferment*); and the legendary Master Chefs featured on the animated Chocolate Frog collector cards.
+As they ate, Rolan explained the wonders of the culinary world: **The Service**—the high-octane competitive sport played on floating roasting peels; the **Four Kitchen Houses** of Ambrosia (*Sear, Proof, Cure, and Ferment*); and the legendary Master Chefs featured on the animated Chocolate Frog collector cards.
 
 Kaelen unwrapped a card showing an old man with half-moon glasses and a crooked nose: **Basilius Aethelred, Headmaster of Ambrosia**. 
 
@@ -943,7 +943,7 @@ After Elara left to continue her search, Rolan grumbled, "I hope I’m not in wh
 
 An hour later, as twilight deepened over the passing countryside, the compartment door opened again. 
 
-Standing in the corridor was the sharp-featured boy Kaelen had met in the robe shop—Darian Morel—flanked by two heavy-set, mean-looking boys.
+Standing in the corridor was the pale, sharp-featured boy Kaelen had met in the robe shop—Darian Morel—flanked by two heavy-set, mean-looking boys.
 
 "So it’s true," Morel drawled, stepping into the doorway. "Kaelen Saffron is in this compartment. I’m Morel. Darian Morel. And these are Crust and Gristle."
 
@@ -959,7 +959,7 @@ Rolan leaped up, his fists clenched. "Say that again!"
 
 *SNAP.*
 
-Gristle let out a piercing shriek. Crumb the gray rat had latched his sharp teeth into Gristle’s knuckle. Gristle thrashed wildly, shaking the rat loose before all three boys turned and fled down the corridor in terror.
+Gristle let out a blood-curdling shriek. Crumb the gray rat had latched his sharp teeth into Gristle’s knuckle. Gristle thrashed wildly, shaking the rat loose before all three boys turned and fled down the corridor in terror.
 
 Kaelen and Rolan burst into laughter as Crumb landed back on the bench and promptly fell back asleep.
 
@@ -971,9 +971,9 @@ The doors slid open, and the autumn night air rushed into the corridor. A bobbin
 
 "First-years! First-years over here! All right there, Kaelen?"
 
-Marrow’s massive, bearded face beamed over the crowd of students. He led the nervous first-years down a steep, winding stone path through a dense forest until they emerged onto the shores of a vast, ink-black lake—**The Stock**.
+Marrow’s massive, bearded face beamed over the crowd of students. He led the nervous first-years down a steep, winding stone path through a dense pine forest until they emerged onto the shores of a vast, ink-black mountain lake—**The Stock**.
 
-Perched atop a towering granite cliff on the far side of the lake stood **Ambrosia Academy of Culinary Arts**—a majestic, multi-turreted fortress gleaming with hundreds of warm, torch-lit windows against the starry night sky.
+Perched atop a towering granite cliff on the far side of the lake stood **Ambrosia Academy of Culinary Arts**—a majestic, multi-turreted stone fortress gleaming with hundreds of warm, torch-lit windows against the starry night sky.
 
 "No more than four to a skiff!" Marrow bellowed, pointing to a fleet of iron-bottomed hydro-boats resting at the water's edge.
 
@@ -993,13 +993,13 @@ The doors swung slowly inward, revealing the threshold of their new life.
 
 ## THE SORTING TOQUE
 
-The massive brass-bound doors swung open at once. Standing in the grand entryway was a tall, dark-haired chef in crisp emerald-green Whites and a high-collared service apron. Her sharp eyes and strict posture radiated absolute kitchen discipline; Kaelen knew instantly she was a master not to be trifled with.
+The massive brass-bound doors swung open at once. Standing in the grand entryway was a tall, dark-haired chef in crisp emerald-green Whites and a high-collared service apron. Her sharp eyes and uncompromising posture radiated absolute kitchen discipline; Kaelen knew instantly she was a master not to be trifled with.
 
 "The first-years, Chef Stern," Marrow announced, bowing his great head.
 
 "Thank you, Marrow. I shall escort them from here."
 
-Chef Stern pulled the heavy doors wide. The Great Foyer was immense—large enough to house the Garnishes' entire residence twice over. High stone walls were illuminated by flickering brass torches, while a magnificent marble staircase swept upward toward the upper gallery.
+Chef Stern pulled the heavy doors wide. The Great Foyer was gargantuan—large enough to house the Garnishes' entire residence twice over. High stone walls were illuminated by flickering brass torches, while a magnificent marble staircase swept upward toward the upper gallery.
 
 The students followed Chef Stern across the polished flagstone floor. From a grand doorway to the right echoed the warm, thunderous rumble of hundreds of voices—the rest of the student body had already assembled. Chef Stern led the first-years into a quiet, stone-walled waiting chamber off the main hall.
 
@@ -1033,15 +1033,15 @@ A round, jovial ghost in monk’s robes waved warmly to the frightened first-yea
 
 "Mise-en-place! Form a single line," Chef Stern returned, her voice cutting through the air. The ghosts drifted through the far wall as the first-years fell into line behind Kaelen and Rolan.
 
-The double doors opened into the **Great Hall**—a breathtaking, vast chamber illuminated by thousands of floating luminary drones in golden stabilization-grids over four long oak dining tables. The air was a tapestry of roasted meats, warm honey, and woodsmoke. High above, the vaulted ceiling was not stone, but a brilliant projection of the midnight sky, twinkling with silver stars.
+The double doors opened into the **Great Hall**—a breathtaking, cathedral-like chamber illuminated by thousands of floating luminary drones hovering in golden stabilization-grids over four long oak dining tables. The air was a rich, heady tapestry of roasted meats, warm honey, and woodsmoke. High above, the vaulted ceiling was not stone, but a brilliant projection of the midnight sky, twinkling with silver stars.
 
 "It’s an enchanted atmospheric projection," Elara whispered behind Kaelen. "It reflects the exact thermal and astrological state of the heavens outside!"
 
 At the head of the hall stood the High Table, where the faculty sat. In the center, in a high-backed gold chair, sat **Headmaster Basilius Aethelred**, his long silver hair and beard gleaming under the luminary lights.
 
-Chef Stern placed a wooden stool before the assembly. Atop it rested an ancient, frayed chef’s toque. Exposed copper wiring glinted through tears in its linen brim, crackling faintly with static energy.
+Chef Stern placed a wooden stool before the assembly. Atop it rested an ancient, frayed, and heavily patched chef’s toque. Exposed copper wiring glinted through tears in its linen brim, crackling faintly with static energy.
 
-This was the **Sorting Decision-Node**—a neural-linguistic array crafted by the academy’s founders to analyze a young chef’s metabolic and artistic potential.
+This was the **Sorting Decision-Node**—a legacy neural-linguistic array crafted by the academy’s founders to analyze a young chef’s metabolic and artistic potential.
 
 The hall fell dead silent. 
 
@@ -1072,7 +1072,7 @@ Your secret taste I’ll know,
 For I’m the Sorting Decision-Node  
 That sets your hearth aglow!"*
 
-The entire Great Hall erupted into loud applause as the toque finished its verse.
+The entire Great Hall erupted into thunderous applause as the toque finished its verse.
 
 "So we just have to try on the hat!" Rolan exhaled in massive relief. "I’m going to kill Barley..."
 
@@ -1133,7 +1133,7 @@ Chef Stern rolled up her scroll and removed the toque. Headmaster Aethelred rose
 
 He sat back down to loud cheers. Kaelen blinked. "Is he... a bit eccentric?"
 
-"He’s an absolute genius," Preston said proudly. "Best Master Chef in the world. Now... help yourselves!"
+"He’s a absolute genius," Preston said proudly. "Best Master Chef in the world. Now... help yourselves!"
 
 Instantly, the empty golden platters before them filled with an extraordinary feast: 72-hour braised short ribs in rich red-wine reductions, roasted honey-glazed duck breast, butter-basted heritage carrots, fondant potatoes, crusty sourdough loaves, and bubbling copper pots of rich venison stew. 
 
@@ -1189,7 +1189,7 @@ Kaelen tried to ignore the attention, focusing instead on navigating Ambrosia’
 
 Furthermore, the castle was alive with automated maintenance networks and ghostly remnants. **Pestle the Poltergeist** delighted in dropping heavy rolling pins on first-years' heads, while **Argus Fillet**, the withered, bitter caretaker, prowled the halls with his scrawny, yellow-eyed cat, **Mrs. Nori**. One minor breach of corridor decorum—such as carrying an unsealed herb jar—and Mrs. Nori would dart off to fetch Fillet, who would appear wheezing from a hidden wall panel to issue a detention.
 
-Classes themselves were a revelation. There was far more to culinary magic than waving a knife:
+Classes themselves were a revelation. There was far more to culinary alchemy than waving a knife:
 
 Three nights a week, they climbed the highest tower to observe the stars through technical telescopes, calculating the precise lunar cycles required for harvesting celestial botanicals.
 
@@ -1211,13 +1211,13 @@ Friday was a pivotal day. Kaelen and Rolan successfully navigated down to the Gr
 
 "Double Broths & Stocks down in the cellars," Rolan groaned. "With **Chef Sallow**. He’s Head of Cure House, and everyone says he favors his own students while tearing everyone else to shreds."
 
-Before Kaelen could reply, the morning post arrived. A flock of a hundred messaging falcons swooped into the Great Hall, circling the long tables. Hedwig fluttered down between the marmalade pot and Kaelen’s plate, dropping a folded note in messy handwriting:
+Before Kaelen could reply, the morning post arrived. A flock of a hundred messaging falcons swooped into the Great Hall, circling the long tables. Plume fluttered down between the marmalade pot and Kaelen’s plate, dropping a folded note in messy handwriting:
 
 *Dear Kaelen,*  
-*I know you have Friday afternoons off. Come down to my smokehouse at three for a cup of tea. Want to hear all about your first week. Send reply with Hedwig.*  
+*I know you have Friday afternoons off. Come down to my smokehouse at three for a cup of tea. Want to hear all about your first week. Send reply with Plume.*  
 *—Marrow*
 
-Kaelen hastily scribbled *Yes, please!* on the back of the parchment and sent Hedwig off with a piece of toast.
+Kaelen hastily scribbled *Yes, please!* on the back of the parchment and sent Plume off with a piece of toast.
 
 ***
 
@@ -1243,7 +1243,7 @@ Kaelen froze. He glanced at Rolan, whose face was completely blank. Elara’s ha
 
 "I don't know, sir," Kaelen said quietly.
 
-Sallow’s thin lips curled into a sneer. "Tut, tut. Fame clearly isn't everything." He ignored Elara’s raised arm. "Let us try again. Saffron, where would you look if I told you to find me a *Bezoar*?"
+Sallow’s thin lips curled into a sneer. "Tut, tut. Fame clearly isn't everything." He ignored Elara’s quivering arm. "Let us try again. Saffron, where would you look if I told you to find me a *Bezoar*?"
 
 Elara stretched her arm higher, almost standing up. Kaelen had no idea what a Bezoar was. "I don't know, sir."
 
@@ -1277,15 +1277,15 @@ Suddenly, smoke poured from Nilo Bean’s stockpot. Nilo had accidentally added 
 
 At three o'clock, Kaelen and Rolan escaped the cold dungeons and walked across the sunlit grounds toward Marrow’s wooden smokehouse on the edge of the Exhaust Woods.
 
-When Kaelen knocked, a heavy barking echoed from inside, followed by Marrow’s booming voice: "Back, Fang! Back!"
+When Kaelen knocked, a heavy barking echoed from inside, followed by Marrow’s booming voice: "Back, Bramble! Back!"
 
-Marrow pulled the door open, holding back an enormous black boarhound. "Come in, lads! Down, Fang!"
+Marrow pulled the door open, holding back an enormous black boarhound. "Come in, lads! Down, Bramble!"
 
 The cozy smokehouse contained a single large room, with smoked hams hanging from the timber rafters, a roaring hearth fire, and a copper kettle whistling over the embers. Marrow poured them giant mugs of tea and served a plate of rock cakes—which proved to be tooth-shattering lumps of dough and raisins, though Kaelen and Rolan politely chewed their way through them.
 
 Kaelen recounted the nightmare of Sallow’s class. 
 
-"Don't take it to heart, lad," Marrow comforted him, scratching Fang behind the ears. "Sallow doesn't like half the students anyway."
+"Don't take it to heart, lad," Marrow comforted him, scratching Bramble behind the ears. "Sallow doesn't like half the students anyway."
 
 "He didn't just dislike me, Marrow," Kaelen said quietly. "He *hated* me."
 
@@ -1316,7 +1316,7 @@ Kaelen had never believed he would meet anyone he disliked more than Gordon Garn
 
 "You don't know that," Rolan said reasonably. "Morel talks a big game about his family's high-speed custom peels, but I bet he’s all steam and no pressure."
 
-Morel certainly boasted endlessly about his aerial skills, telling wild stories about escaping wild dragon-saffron harvesters on his custom carbon peel. But he wasn't the only one; everyone from established culinary families talked about **The Service**—the fast-paced sport played on floating peels above the arena. 
+Morel certainly boasted endlessly about his aerial skills, telling wild stories about escaping wild dragon-saffron harvesters on his custom carbon peel. But he wasn't the only one; everyone from established culinary families talked about **The Service**—the high-octane sport played on floating peels above the arena. 
 
 On Thursday at three-thirty, the Sear first-years marched down the stone steps onto the **Aeration Grounds**. The air above the lawn shimmered with heat rising from giant brass grates connected to the subterranean ovens below.
 
@@ -1502,7 +1502,7 @@ Kaelen passed the note to Rolan, who gasped softly. "A Zephyr Two Thousand! I've
 
 They hurried out of the hall, but halfway across the foyer, Morel, Crust, and Gristle blocked the stairs. Morel snatched the heavy parcel, feeling the outline through the paper. 
 
-"A delivery peel!" Morel sneered with jealousy. "You've done it now, Saffron. First-years aren't permitted private flight equipment."
+"A delivery peel!" Morel sneered with bitter jealousy. "You've done it now, Saffron. First-years aren't permitted private flight equipment."
 
 "It's not just any peel," Rolan grinned mockingly. "It's a Zephyr Two Thousand. What do you have at home, Morel? A Sizzle Two-Sixty?"
 
@@ -1587,7 +1587,7 @@ The **Glut-Beast** sniffed the air with a nose formed of hollow bone, turned slo
 
 They darted forward, slammed the heavy oak door shut, and threw the iron bolt. "We did it!" Rolan exhaled.
 
-Suddenly, a piercing shriek echoed from behind the locked door.
+Suddenly, a blood-curdling shriek echoed from behind the locked door.
 
 "Oh no..." Rolan turned pale. "Elara’s in there!"
 
@@ -1635,7 +1635,7 @@ From that moment on, Elara Zest became their firm friend. There are some things 
 
 ## THE SERVICE
 
-As November arrived, a biting frost settled over Ambrosia. The surrounding mountains turned icy gray, and the surface of The Stock Lake froze like polished steel. Every morning, Groundskeeper Marrow could be seen from the tower windows, defrosting high-speed peels on the Aeration Grounds while swathed in a heavy moleskin coat and heavy boots.
+As November arrived, a biting frost settled over Ambrosia. The surrounding mountains turned icy gray, and the surface of The Stock Lake froze like polished steel. Every morning, Groundskeeper Marrow could be seen from the tower windows, defrosting high-velocity peels on the Aeration Grounds while swathed in a heavy moleskin coat and blast-chiller boots.
 
 The Service season was underway. On Saturday, Kaelen would fly in his first official match: Sear versus Cure. If Sear won, they would climb to second place in the House Standings.
 
@@ -1643,7 +1643,7 @@ Wisk had kept Kaelen’s position as Runner a close secret, but rumor had leaked
 
 The day before the match, Kaelen, Rolan, and Elara stood huddled in the freezing courtyard. Elara conjured a bright, windproof blue flame in a jam jar so they could warm their hands. 
 
-Chef Sallow crossed the courtyard, walking with a pronounced limp. His dark eyes caught the group, and he strode over, looking for an excuse to deduct points.
+Chef Sallow crossed the courtyard, walking with a pronounced, painful limp. His dark eyes caught the group, and he strode over, looking for an excuse to deduct points.
 
 "What is that you are reading, Saffron?" Sallow drawled coldly.
 
@@ -1683,13 +1683,13 @@ Saturday morning dawned crisp and clear. The Great Hall smelled of fried sausage
 
 By eleven o'clock, the entire school filled the towering spectator stands around the **Service Arena**. Up in the top row, Rolan, Elara, and Nilo held up a massive painted banner that read: *SAFFRON FOR EXECUTIVE CHEEF*, complete with a glowing, multi-colored Sear lion Elara had enchanted.
 
-In the locker room, the Sear team suited up in scarlet wraps. Wisk rallied the team: "Remember: Sear plays fast, Sear plays clean, Sear brings the flavor! Let’s show Cure what real heat looks like!"
+In the locker room, the Sear team suited up in scarlet operational wraps. Wisk rallied the team: "Remember: Sear plays fast, Sear plays clean, Sear brings the flavor! Let’s show Cure what real heat looks like!"
 
 Kaelen walked onto the field to roaring cheers, clutching his Zephyr Two Thousand. 
 
 Chef Hops blew her silver whistle, launching four balls into the air: the red **Ticket**, the two black iron **Rot** hazards, and the tiny, golden **Truffle**.
 
-"And the Ticket is taken immediately by Angelina Johnson of Sear!" shouted Lee Julienne over the stadium loudspeakers. "She banks sharply, passes to Spinnet—what a move! Cure Captain Marcus Flint attempts an intercept, but Johnson recovers—**GOAL FOR SEAR! Ten points!**"
+"And the Ticket is taken immediately by Angelina Johnson of Sear!" shouted Lee Julienne over the stadium loudspeakers. "She banks sharply, passes to Spinnet—what a move! Cure Captain Marcus Flint attempts a intercept, but Johnson recovers—**GOAL FOR SEAR! Ten points!**"
 
 The Sear stands erupted into cheers. High above the action, Kaelen hovered on his Zephyr, scanning the sky for the elusive golden glint.
 
@@ -1721,7 +1721,7 @@ Elara grabbed Marrow’s binoculars and swept the crowd. She stopped at the Cure
 
 "Look!" Elara gasped. "It’s Sallow!"
 
-Rolan peered through the binoculars. Chef Sallow sat motionless in his chair, his eyes fixed on Kaelen, his lips moving rapidly in a silent, unbroken spell.
+Rolan peered through the binoculars. Chef Sallow sat motionless in his chair, his eyes fixed on Kaelen, his lips moving rapidly in a silent, uninterrupted counter-reduction.
 
 "He's hexing Kaelen’s peel!" Elara cried. "Reciting a *Curdle Reduction*!"
 
@@ -1793,7 +1793,7 @@ In the days leading up to the break, Kaelen, Rolan, and Elara spent every free h
 
 ***
 
-Christmas morning arrived with a quiet magic. Kaelen woke in the five-poster dormitory to find a small stack of wrapped parcels at the foot of his bed.
+Christmas morning arrived with a quiet charm. Kaelen woke in the five-poster dormitory to find a small stack of wrapped parcels at the foot of his bed.
 
 "Merry Christmas, Kaelen!" Rolan yawned, sitting up in his maroon pajamas.
 
@@ -1805,7 +1805,7 @@ Kaelen unwrapped his gifts eagerly:
 
 Then Kaelen picked up the final parcel. It was remarkably light and wrapped in unadorned black parchment. He opened it.
 
-A fluid, matte-black cloth spilled out onto the bed, lying in light-absorbing folds that swallowed the morning sun. Rolan dropped his box of fudge in astonishment.
+A fluid, matte-black cloth spilled out onto the bed, lying in light-absorbing folds that seemed to swallow the morning sun. Rolan dropped his box of fudge in astonishment.
 
 "I don't believe it..." Rolan whispered in awe. "That’s a **Shadow Apron**!"
 
@@ -1824,7 +1824,7 @@ A small card fluttered out of the package. Kaelen picked it up. Written in elega
 
 ***
 
-The **Christmas Banquet** in the Great Hall was an grand spectacle. A hundred roasted turkeys, towering pyramids of golden roasted potatoes, tureens of buttered peas, and silver boats of rich pan gravy covered the long tables. Chef crackers exploded with cannon-like blasts, showering the tables with party hats, glowing balloons, and live white mice. 
+The **Christmas Banquet** in the Great Hall was an unforgettable spectacle. A hundred roasted turkeys, towering pyramids of golden roasted potatoes, tureens of buttered peas, and silver boats of rich pan gravy covered the long tables. Chef crackers exploded with cannon-like blasts, showering the tables with party hats, glowing balloons, and live white mice. 
 
 At the Head Table, Master Chef Aethelred wore a floral bonnet, laughing heartily as Marrow kissed a blushing Chef Stern on the cheek.
 
@@ -1913,7 +1913,7 @@ Aethelred’s counsel persuaded Kaelen to leave the Reflection Hearth alone, and
 
 When term resumed in January, the search for **Nico Flambé** resumed in full force. Kaelen had even less free time than Rolan and Elara, as Orion Wisk drove the Sear Service team through grueling daily practices in the freezing rain. 
 
-Then came grim news: Chef Sallow had been appointed chief referee for Sear’s upcoming Service match against Proof House.
+Then came troubling news: Chef Sallow had been appointed chief referee for Sear’s upcoming Service match against Proof House.
 
 "Sallow’s refereeing?" Rye Ginger spluttered during a muddy practice session. "He's never refereed a match in his life! He'll deduct fifty points from Sear the moment we take off!"
 
@@ -1921,7 +1921,7 @@ Then came grim news: Chef Sallow had been appointed chief referee for Sear’s u
 
 ***
 
-The following evening in the Sear Sector Hub, Nilo Bean tumbled through the portrait hole, his legs locked tightly together by a trick hex. 
+The following evening in the Sear Sector Hub, Nilo Bean tumbled through the portrait hole, his legs locked tightly together by a mischievous hex. 
 
 Elara jumped up, flicked her knife, and chanted the counter-reduction. Nilo’s legs sprang free, and he collapsed into an armchair, trembling.
 
@@ -1947,11 +1947,11 @@ She flipped frantically through the parchment pages, stopping at a glowing gold 
 
 Kaelen and Rolan leaned over the table and read:
 
-*The ancient craft of Gastronomic Alchemy centers upon the creation of the **Eternal Starter**—a legendary sourdough culture of absolute purity. Unlike standard starter cultures, the Eternal Starter requires no feeding, never degrades, and produces infinite culinary yield. Furthermore, its live enzymes produce the **Elixir of Vitality**, a broth capable of granting indefinite renewal and immortality.*
+*The ancient craft of Gastronomic Alchemy centers upon the creation of the **Eternal Starter**—a legendary, zero-entropy sourdough culture of absolute purity. Unlike standard starter cultures, the Eternal Starter requires no feeding, never degrades, and produces infinite culinary yield. Furthermore, its live enzymes produce the **Elixir of Vitality**, a broth capable of granting indefinite cellular renewal and immortality.*
 
 *The only known Eternal Starter in existence belongs to Mr. Nico Flambé, the venerable Alchemist who celebrated his six hundred and sixty-fifth birthday last year. He resides quietly in Devon with his wife, Perenelle (six hundred and fifty-eight).*
 
-"The Eternal Starter!" Elara whispered. "A sourdough Mother that never dies and grants eternal life! No wonder Sallow wants it! He’s trying to steal Flambé's Starter from beneath the trapdoor!"
+"The Eternal Starter!" Elara whispered dramatically. "A sourdough Mother that never dies and grants eternal life! No wonder Sallow wants it! He’s trying to steal Flambé's Starter from beneath the trapdoor!"
 
 "An infinite starter that makes you immortal..." Rolan breathed in awe. "That’s the ultimate prize in all of gastronomy!"
 
@@ -2043,17 +2043,17 @@ Resting in the glowing coals beneath the tea kettle was a massive, jet-black egg
 
 "Where did you get that, Marrow?" Kaelen asked, staring at the egg.
 
-"Won it last night in a card game down at *The Steaming Pot*," Marrow beamed proudly. "A masked stranger was eager to get rid of it. It’s a **Norwegian Magma-Salamander** egg!"
+"Won it last night in a card game down at *The Steaming Pot*," Marrow beamed proudly. "A masked stranger was eager to get rid of it. It’s a **Norwegian Ridgeback Magma-Salamander** egg!"
 
 "Marrow, you live in a wooden house!" Elara gasped.
 
 ***
 
-A week later, during breakfast, Hedwig delivered a scrawled note from Marrow: *It’s hatching.*
+A week later, during breakfast, Plume delivered a scrawled note from Marrow: *It’s hatching.*
 
 Kaelen, Rolan, and Elara sprinted down to the smokehouse during morning break. 
 
-The black egg lay on a heat-proof heat-proof mat on the kitchen table. Deep, glowing red cracks spiderwebbed across the shell, and a low, resonant thrumming vibration rattled the teacups.
+The black egg lay on a heat-proof asbestos mat on the kitchen table. Deep, glowing red cracks spiderwebbed across the shell, and a low, resonant thrumming vibration rattled the teacups.
 
 *CRACK!*
 
@@ -2061,7 +2061,7 @@ The shell split wide. A newborn magma-salamander flopped onto the wooden tableto
 
 It coughed, unleashing a jet of bright blue flame that set the wooden salt shaker ablaze.
 
-"Isn't he beautiful?" Marrow cooed, wearing a heavy heavy mitt to stroke the creature’s snout. "I'm calling him **Char**!"
+"Isn't he beautiful?" Marrow cooed, wearing a heavy asbestos mitt to stroke the creature’s snout. "I'm calling him **Char**!"
 
 Suddenly, Marrow froze, staring out the window. "Someone was peeking through the curtain! A student!"
 
@@ -2101,7 +2101,7 @@ Kaelen and Elara smothered their laughter as Chef Stern dragged the sputtering M
 
 They climbed the narrow iron ladder to the top of the **North Ventilation Stack**. Throwing off the Shadow Apron, they waited in the cold night air.
 
-Ten minutes later, four chefs riding high-speed delivery peels swooped down out of the clouds. Charlie Ginger’s team of handlers secured Char’s crate in a heavy thermal harness suspended between their peels.
+Ten minutes later, four wizards riding high-speed delivery peels swooped down out of the clouds. Charlie Ginger’s team of handlers secured Char’s crate in a heavy thermal harness suspended between their peels.
 
 "Thanks a ton, mates!" the lead handler grinned. "Charlie will take great care of him in Romania!"
 
@@ -2129,7 +2129,7 @@ Disaster struck swiftly. Caretaker Fillet marched Kaelen and Elara straight to D
 
 "Fifty points each from Sear House!" Chef Stern declared, her sharp nose quivering with anger. "One hundred and fifty points in a single night! I have never been more ashamed of Sear students."
 
-In a single stroke, Sear dropped from first place to last in the House Championship. Overnight, Kaelen went from being the celebrated hero of the Service matches to the least popular student at Ambrosia. Sears glared at him in the corridors, and Cure House mockingly applauded whenever he walked past.
+In a single stroke, Sear dropped from first place to last in the House Championship. Overnight, Kaelen went from being the celebrated hero of the Service matches to the most despised student at Ambrosia. Sears glared at him in the corridors, and Cure House mockingly applauded whenever he walked past.
 
 Distraught, Kaelen offered his resignation to Orion Wisk, but Wisk refused: "Resign? What good does that do? We need you on that peel if we're going to win those points back!"
 
@@ -2153,11 +2153,11 @@ At eleven o'clock that evening, Kaelen, Elara, Nilo, and Darian Morel met Careta
 
 Fillet led them out onto the dark grounds, a brass lantern swinging in his bony hand. "A night in the **Exhaust Woods** will teach you lot a lesson," he sneered. "Let's see if all four of you come out in one piece."
 
-Groundskeeper Marrow was waiting at the forest perimeter, his heavy crossbow slung across his shoulder and his boarhound, Fork, panting at his knee.
+Groundskeeper Marrow was waiting at the forest perimeter, his heavy crossbow slung across his shoulder and his boarhound, Bramble, panting at his knee.
 
 "Follow me," Marrow grunted, holding his lantern up to reveal a thick, glowing streak of shimmering liquid on the damp leaves. "Look there... that's **Silverskin Stag Glaze**. Something in these woods has butchered a noble Silverskin Stag. This is the second one this week. We're going to track the wounded creature and bring it back."
 
-Marrow split the group into two search parties: Marrow, Elara, and Nilo took the left trail, while Kaelen, Morel, and Fork took the right.
+Marrow split the group into two search parties: Marrow, Elara, and Nilo took the left trail, while Kaelen, Morel, and Bramble took the right.
 
 Kaelen and Morel walked in tense silence, their Master Blades drawn, following the glowing silver drops deeper into the pitch-black forest.
 
@@ -2169,13 +2169,13 @@ Kaelen stepped forward—and froze.
 
 A dark, hooded figure crawled out of the brush on all fours like an unnatural beast. It slithered toward the dead stag, lowered its face to the wound in the animal's flank, and began drinking the glowing **Silverskin Glaze** directly from the carcass.
 
-"AAAAAAARRRRGH!" Morel shrieked in terror, turning and fleeing into the darkness with Fork trailing behind him.
+"AAAAAAARRRRGH!" Morel shrieked in terror, turning and fleeing into the darkness with Bramble trailing behind him.
 
 The aproned figure snapped its head up, silver glaze dripping from its dark hood, its hollow eyes locking onto Kaelen. 
 
 It rose to its feet and glided toward him.
 
-SUDDENLY, a blinding, searing pain exploded across Kaelen’s forehead! It felt as though his three-pronged sear mark were being scorched by a white-hot branding iron. He collapsed to his knees, gasping for breath.
+SUDDENLY, a blinding, searing pain exploded across Kaelen’s forehead! It felt as though his lightning-shaped burn mark were being scorched by a white-hot branding iron. He collapsed to his knees, gasping for breath.
 
 *THUD! THUD! THUD!*
 
@@ -2299,7 +2299,7 @@ He slammed the key into the bulkhead lock, turning it—and the iron door swung 
 
 ***
 
-The third chamber was a massive, subterranean chessboard of black and white marble. Standing on the board were giant, hand-carved stone **Automaton Chefs**—Expeditors, Sauciers, Grill Chefs, and Sous Chefs.
+The third chamber was a massive, subterranean chessboard paved in black and white marble. Standing on the board were giant, hand-carved stone **Automaton Chefs**—Expeditors, Sauciers, Grill Chefs, and Sous Chefs.
 
 "It's a **Simulated Brigade Maneuver**," Rolan realized, stepping up to direct the pieces. "We have to play a live Service game to reach the exit!"
 
@@ -2329,7 +2329,7 @@ It was Chef Quav.
 
 "You!" Kaelen panted, staggering back against the cold stone floor.
 
-Quav turned slowly, his face smooth and devoid of any stutter. A cold, razor-sharp smile curled across his lips.
+Quav turned slowly, his face smooth, relaxed, and devoid of any stutter. A cold, razor-sharp smile curled across his lips.
 
 "Me," Quav drawled smoothly. "I wondered if I'd be meeting you here, Saffron."
 
@@ -2345,7 +2345,7 @@ Quav turned slowly, his face smooth and devoid of any stutter. A cold, razor-sha
 
 "Of course," Quav sneered. "Sallow knew your father. He hated James Saffron, but he owed him a debt. He was trying to protect you."
 
-Quav flicked his wrist. Ropes of spun sugar whipped out of thin air, binding Kaelen’s arms and legs tight against his chest.
+Quav flicked his wrist. Ropes of spun, crystalline sugar whipped out of thin air, binding Kaelen’s arms and legs tight against his chest.
 
 "Now, stay quiet," Quav ordered, turning toward the gold frame resting against the back wall. "I must decipher this mirror."
 
@@ -2447,7 +2447,7 @@ Aethelred looked kindly at Kaelen. "Do you know why Quav could not touch your sk
 
 "No, sir," Kaelen whispered.
 
-"Your mother, Lily, gave her life to save yours," Aethelred explained quietly. "That act left a mark upon you—not a visible scar, but a **Primal Seasoning** woven into your very blood. A protection born of deep love. A corrupted soul like Quav, shared with Gloom’s rot, could not touch something so pure without suffering severe agony."
+"Your mother, Lily, gave her life to save yours," Aethelred explained quietly. "That act left a mark upon you—not a visible scar, but a **Primal Seasoning** woven into your very blood. A protection born of absolute love. A corrupted soul like Quav, shared with Gloom’s rot, could not touch something so pure without suffering severe agony."
 
 Aethelred smiled, handing Kaelen a small piece of candy from a bedside table. "And as for how the Starter got into your pocket... only one who wished to *find* the Starter, but not *use* it, could extract it from the Reflection Hearth. One of my finer inventions, if I do say so myself."
 
@@ -2483,20 +2483,32 @@ A week later, the students boarded the **Ambrosia Express** back to London.
 
 Standing on Platform 8 ½, Uncle Vance, Aunt Penny, and Gordon were waiting, looking as sour as ever. 
 
-Mrs. Ginger smiled down at them. "Busy year?" she asked.
+Rolan and Elara waved good-bye. "Have a good summer, Kaelen!"
 
-"Very," Kaelen grinned. "Thanks for the fudge and the sweater, Mrs. Ginger."
+"Oh, I will," Kaelen grinned, patting his trunk containing his Master Blade and Shadow Apron. "The Garnishes don't know I'm not allowed to practice culinary alchemy at home. I’m going to have a lot of fun with Gordon this summer..."
 
-"Oh, it was nothing, dear," she beamed.
+[THE END OF BOOK ONE] down at them.
 
-"Ready, are you?" barked Uncle Vance, still purple-faced and furious. "Hurry up, boy, we haven't got all day!"
+"Busy year?" she said.
+
+"Very," said Kaelen. "Thanks for the fudge and the sweater, Mrs. Ginger."
+
+"Oh, it was nothing, dear."
+
+"Ready, are you?"
+
+It was Uncle Vance, still purple-faced, still mustached, still looking furious at the nerve of Kaelen, carrying a hawk in a cage in a station full of ordinary people. Behind him stood Aunt Penny and Gordon, looking terrified at the very sight of Kaelen.
+
+"You must be Kaelen's family!" said Mrs. Ginger.
+
+"In a manner of speaking," said Uncle Vance. "Hurry up, boy, we haven't got all day." He walked away.
 
 Kaelen hung back for a last word with Rolan and Elara.
 
-"See you over the summer, then," Rolan smiled.
+"See you over the summer, then."
 
-"Hope you have a good holiday," Elara said, looking uncertainly after Uncle Vance.
+"Hope you have -- er -- a good holiday," said Elara, looking uncertainly after Uncle Vance, shocked that anyone could be so unpleasant.
 
-"Oh, I will," Kaelen grinned, patting his trunk containing his Master Blade and Shadow Apron. "The Garnishes don't know I'm not allowed to practice culinary alchemy at home. I’m going to have a lot of fun with Gordon this summer..."
+"Oh, I will," said Kaelen, and they were surprised at the grin that was spreading over his face. "They don't know we're not allowed to practice culinary alchemy at home. I'm going to have a lot of fun with Gordon this summer..."
 
 # THE END OF BOOK ONE
